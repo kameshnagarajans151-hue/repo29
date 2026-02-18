@@ -18,3 +18,5 @@ I hope to learn collaborative development workflows, version control best practi
 - Contribute to open source projects
 - Build real-world software applications
 
+## Fun Fact
+I enjoy solving coding challenges and continuously improving my technical skills.
